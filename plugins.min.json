@@ -1,0 +1,19 @@
+[
+  {
+    "id": "zlibrary-books",
+    "name": "Z-Library (Books)",
+    "description": "Finds EPUB/PDF/MOBI editions of the title you are viewing on Z-Library.",
+    "version": "1.0.0",
+    "author": "tahmidahmedrabbi0",
+    "supportedTypes": ["movie", "tv"],
+    "filename": "zlib.js",
+    "enabled": true,
+    "logo": "",
+    "homepage": "https://z-library.bz/",
+    "contentLanguage": ["en"],
+    "formats": ["epub", "pdf", "mobi", "azw3"],
+    "limited": true,
+    "disabledPlatforms": [],
+    "supportsExternalPlayer": true
+  }
+]
