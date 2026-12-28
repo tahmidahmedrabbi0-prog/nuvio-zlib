@@ -3,7 +3,7 @@
     "id": "zlibrary-books",
     "name": "Z-Library (Books)",
     "description": "Finds EPUB/PDF/MOBI editions of the title you are viewing on Z-Library.",
-    "version": "1.0.0",
+    "version": "1.0.2",
     "author": "tahmidahmedrabbi0",
     "supportedTypes": ["book"],
     "filename": "zlib.js",
