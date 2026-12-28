@@ -5,7 +5,7 @@
     "description": "Finds EPUB/PDF/MOBI editions of the title you are viewing on Z-Library.",
     "version": "1.0.0",
     "author": "tahmidahmedrabbi0",
-    "supportedTypes": ["movie", "tv"],
+    "supportedTypes": ["book"],
     "filename": "zlib.js",
     "enabled": true,
     "logo": "",
